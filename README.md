@@ -1,2 +1,4 @@
 # Hoops-Habits
-PWA de suivi d'habitudes pour basketteur, inspirée d'Habitify : shoot, prépa physique, récupération, sommeil et lycée. React, TypeScript, Tailwind, hors-ligne.
+Hoops Habits est une application web progressive qui aide un basketteur à tenir ses routines au quotidien : séances de shoot, mobilité, préparation physique, récupération du soir, sommeil et travail scolaire. Elle s'installe sur iPhone et Android comme une vraie app, fonctionne hors ligne et garde toutes les données sur l'appareil.
+
+Le Journal affiche les habitudes du jour par moment de la journée, avec des gestes de glissement pour valider, passer ou noter, et un minuteur (compte à rebours, Pomodoro, chrono) qui crédite le temps passé. L'onglet Progrès montre les taux de réussite, une heatmap sur 12 semaines et la courbe de complétion face au niveau d'énergie. Les séries sont calculées avec précision : les jours non programmés ne les cassent pas, et un Mode Repos / Blessure les gèle sans pénalité. Les données s'exportent et s'importent en JSON.
